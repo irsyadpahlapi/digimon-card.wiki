@@ -1,4 +1,4 @@
----
+```---
 config:
   theme: redux
 ---
